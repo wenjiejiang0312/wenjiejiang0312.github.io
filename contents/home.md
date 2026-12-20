@@ -1,15 +1,19 @@
+# 姜文杰
 
-[![wenjiejiang0312](https://img.shields.io/badge/wenjiejiang0312-github-blue?logo=github)](https://github.com/wenjiejiang0312)
+具身智能与机器人
 
-目前就读于软件工程专业（2023—2027）。  
-主要研究方向为人工智能与具身智能模仿学习，聚焦于机器人操作、扩散策略（Diffusion Policy）与智能控制系统的研究与实践。
+[wenjiejiang01@163.com](mailto:wenjiejiang01@163.com) ｜ [github.com/wenjiejiang0312](https://github.com/wenjiejiang0312) ｜ [个人主页](https://wenjiejiang0312.github.io/)
 
-#### 联系方式
-邮箱：wenjiejiang01@163.com
+## 个人简介
 
-#### 教育背景
-学士学位（在读），软件工程专业，，2023—2027。
+专注于机械臂视觉抓取与模仿学习。独立搭建双主双从遥操作平台，用示教数据训练双臂操作策略。在智能车与机器人竞赛中负责视觉算法与运动控制，获两项全国一等奖。
 
-#### 研究方向
-人工智能、具身智能、模仿学习、扩散模型、机器人操作。
+## 教育背景
 
+软件工程 · 本科在读 ｜ 2023.09 至今，预计 2027 年毕业
+
+## 技术技能
+
+**编程与工具**　Python、C++、Git、Linux（Ubuntu）
+
+**机器人控制**　ROS、MoveIt、Gazebo、RViz、运动规划、PID 控制

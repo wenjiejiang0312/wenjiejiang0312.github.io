@@ -1,14 +1,19 @@
+# Wenjie Jiang
 
-[![wenjiejiang0312](https://img.shields.io/badge/wenjiejiang0312-github-blue?logo=github)](https://github.com/wenjiejiang0312)
+Embodied AI & Robotics
 
-He is currently an undergraduate student majoring in **Software Engineering** (2023—2027).  
-His research interests lie in **Artificial Intelligence** and **Embodied Imitation Learning**, with a focus on **robot manipulation**, **diffusion policies**, and **intelligent control systems**.
+[wenjiejiang01@163.com](mailto:wenjiejiang01@163.com) ｜ [github.com/wenjiejiang0312](https://github.com/wenjiejiang0312) ｜ [Website](https://wenjiejiang0312.github.io/)
 
-#### Contact
-Email: wenjiejiang01@163.com
+## Profile
 
-#### Education
-B.E., Software Engineering, 2023—2027.
+I build systems for robotic grasping and imitation learning. I trained bimanual policies on demonstrations from a teleoperation rig I built. My work on vision and motion control helped my teams win two national first prizes.
 
-#### Research Interests
-Artificial Intelligence, Embodied Intelligence, Imitation Learning, Diffusion Models, Robot Manipulation.
+## Education
+
+B.E. in Software Engineering ｜ Sep 2023 – 2027 (expected)
+
+## Technical Skills
+
+**Programming & tools**　Python, C++, Git, Linux (Ubuntu)
+
+**Robotics**　ROS, MoveIt, Gazebo, RViz, motion planning, PID control
