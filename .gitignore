@@ -8,3 +8,4 @@ static/assets/img/awards/
 *.pdf
 !resume-cn.pdf
 !resume-en.pdf
+!resume.pdf
