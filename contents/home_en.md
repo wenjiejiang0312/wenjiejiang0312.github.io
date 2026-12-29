@@ -2,18 +2,18 @@
 
 Embodied AI & Robotics
 
-[wenjiejiang01@163.com](mailto:wenjiejiang01@163.com) ｜ [github.com/wenjiejiang0312](https://github.com/wenjiejiang0312) ｜ [Website](https://wenjiejiang0312.github.io/)
+[wenjiejiang01@163.com](mailto:wenjiejiang01@163.com) · [GitHub](https://github.com/wenjiejiang0312) · [Website](https://wenjiejiang0312.github.io/)
 
-## Profile
+I build robotics software and test it on real hardware. My work spans bimanual teleoperation, multimodal data collection and imitation learning.
 
-I build systems for robotic grasping and imitation learning. I trained bimanual policies on demonstrations from a teleoperation rig I built. My work on vision and motion control helped my teams win two national first prizes.
+## Background
 
-## Education
+B.S. in Software Engineering · Class of 2027
 
-B.E. in Software Engineering ｜ Sep 2023 – 2027 (expected)
+**Programming & tools**　Python · C++ · Linux · Git
 
-## Technical Skills
+**Robotics**　ROS · MoveIt · Gazebo · RViz · LeRobot
 
-**Programming & tools**　Python, C++, Git, Linux (Ubuntu)
+**Qualifications**　CET-4 · HCIA-Datacom
 
-**Robotics**　ROS, MoveIt, Gazebo, RViz, motion planning, PID control
+[InternLM Camp notes](https://github.com/wenjiejiang0312/InternLM-openNotebook)

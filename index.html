@@ -1,28 +1,51 @@
 <!doctype html>
-<html lang="zh-CN"><head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>姜文杰 · Wenjie Jiang | Robotics</title>
-<meta name="description" content="姜文杰，软件工程本科生。机械臂视觉抓取、双臂遥操作与模仿学习。">
-<link rel="icon" href="static/assets/1.ico">
-<link rel="stylesheet" href="static/css/main.css">
-<script defer src="contents/profile.js"></script>
-<script defer src="static/js/scripts.js"></script>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="姜文杰的机器人项目与开发记录。双臂遥操作、模仿学习、UR5 多模态数据采集与视觉抓取。">
+  <meta name="theme-color" content="#ffffff">
+  <title>姜文杰 · Wenjie Jiang — Robotics</title>
+  <link rel="canonical" href="https://wenjiejiang0312.github.io/">
+  <link rel="icon" type="image/svg+xml" href="static/assets/mark.svg">
+  <link rel="stylesheet" href="static/css/main.css?v=3">
+  <script defer src="contents/profile.js?v=3"></script>
+  <script defer src="static/js/scripts.js?v=3"></script>
 </head>
 <body id="top">
-<header><div class="wrap bar">
-<a class="brand" href="#top"><svg width="39" height="32" viewBox="0 0 44 34" aria-hidden="true"><path d="M3 4l6 25h4l6-17 5 17h4l7-25" fill="none" stroke="currentColor" stroke-width="5"/><path d="M42 4l-6 25-4 3" fill="none" stroke="#f16026" stroke-width="4"/></svg>Wenjie Jiang</a>
-<nav id="nav"></nav><div class="actions">
-<button id="lang" type="button"></button><a id="download" class="button"></a>
-<button id="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu">☰</button>
-</div></div></header>
-<main>
-<section id="home"><div class="wrap hero">
-<div class="intro"><div class="eyebrow" id="domain"></div><h1></h1>
-<p id="bio"></p><div id="links"></div></div>
-</div></section>
-<div id="sections" class="wrap"></div>
-</main>
-<footer><div class="wrap"><span>© Wenjie Jiang</span><a href="https://github.com/wenjiejiang0312/wenjiejiang0312.github.io/blob/main/LICENSE">MIT License</a><a id="back" href="#top"></a></div></footer>
-<dialog id="viewer"><div class="toolbar"><span id="caption"></span><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button><button id="close" aria-label="Close">×</button></div><img id="cert" alt=""></dialog>
-</body></html>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="static/assets/mark.svg" width="36" height="36" alt="">Wenjie Jiang</a>
+      <nav id="nav" aria-label="站内导航"></nav>
+      <div class="tools">
+        <button id="lang" type="button" aria-label="Switch to English">EN</button>
+        <a id="download" href="resume-cn.pdf" download>下载简历</a>
+        <button type="button" id="menu" aria-expanded="false" aria-controls="nav" aria-label="菜单"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section id="home">
+      <div class="wrap hero">
+        <div class="intro">
+          <p class="eyebrow" id="focus">具身智能与机器人</p>
+          <h1>姜文杰 <span>Wenjie Jiang</span></h1>
+          <p id="bio">我做机器人软件，喜欢把算法放到真实机械臂上验证。最近的项目围绕双臂遥操作、多模态数据采集和模仿学习展开。</p>
+          <div id="links"><a href="mailto:wenjiejiang01@163.com">wenjiejiang01@163.com</a></div>
+        </div>
+        <div class="figure" aria-hidden="true"><canvas id="trace" width="1200" height="810"></canvas></div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="projects">
+        <div class="sectionhead"><h2></h2><div id="filters" role="group"></div></div>
+        <div id="grid"></div>
+      </section>
+      <section id="skills" class="chapter"><h2></h2><dl id="stack"></dl></section>
+      <section id="awards" class="chapter"><h2></h2><ol id="honors"></ol></section>
+      <noscript><p><a href="contents/projects.md">项目经历</a> · <a href="contents/awards.md">竞赛获奖</a> · <a href="resume-en.pdf">English CV</a></p></noscript>
+    </div>
+  </main>
+  <footer><div class="wrap"><span>© 2026 Wenjie Jiang</span><a href="https://github.com/wenjiejiang0312/wenjiejiang0312.github.io" target="_blank" rel="noopener" id="source"></a><a id="back" href="#top"></a></div></footer>
+</body>
+</html>

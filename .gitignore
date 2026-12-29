@@ -1,2 +1,10 @@
 *.DS_Store
-
+Thumbs.db
+# Private materials
+private/
+static/assets/img/awards/
+*.docx
+*.bundle
+*.pdf
+!resume-cn.pdf
+!resume-en.pdf
